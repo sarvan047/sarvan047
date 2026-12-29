@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm [Saravanaraj] 👋
 
-<!--
-**sarvan047/sarvan047** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[One line about you, e.g. "Computer science student who likes building web apps"]
 
-Here are some ideas to get you started:
+## About me
+- 🔭 Working on: [current project]
+- 🌱 Learning: [skills or languages]
+- 📫 Reach me: [email or LinkedIn]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+[e.g. Python, HTML, CSS, JavaScript, Git]
+
+## Projects
+| Project | What it does | Built with |
+|---|---|---|
+| [Name](repository-link) | [One line] | [Tools] |
+| [Name](repository-link) | [One line] | [Tools] |
